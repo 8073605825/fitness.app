@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fitness App Onboarding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            primary: "#6A3DE8",
+            "background-light": "#F3F4F6", // A light gray for light mode
+            "background-dark": "#1A1A1A",
+            "accent-yellow": "#FDEE21",
+            "button-dark": "#303030",
+            "button-border-dark": "#505050",
+            "text-light": "#111827", // Dark gray for text in light mode
+            "text-dark": "#FFFFFF"
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"],
+          },
+          fontSize: {
+            '28pt': ['28px', {
+              lineHeight: '1.2em'
+            }],
+            '14pt': ['14px', {
+              lineHeight: '1.4em'
+            }],
+            '16pt': ['16px', {
+              lineHeight: '1.5'
+            }],
+          },
+          borderRadius: {
+            '30px': '30px',
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="mx-auto max-w-sm h-screen overflow-hidden flex flex-col bg-background-light dark:bg-background-dark">
+<div class="relative flex-grow min-h-0 flex flex-col justify-end" style="flex-basis: 60%;">
+<img alt="A woman in athletic wear lifting a weight plate during a workout in a gym." class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxGLUkHCpxkFMNGKHoZc0vvfa4ZhnNLcuMOcAhN9fk7inuc_VuxO1qPW5yh2-U8j8S4TQqM5a-YgVPvWbn9LhTthy_9jf4QDa3fzSTMMVrOHQvdG5XeSAzNWEl1X0MwZNm0_HhTj9gjDEuhMN7rK2D5oAta_Y7nuoc-6SUysl1AmhUKL4rW3vtsNXYUHSdCsfppXLCpFjRcGE-fkhjjtUy4_7bj_Vyu-3-ALOnm3kKKPeIb_7WmoP8fw5EX9hEnV3SFZXgLKvnOGs"/>
+<div class="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="relative px-6 pb-5">
+<h1 class="text-accent-yellow font-bold text-28pt text-center">
+          Consistency Is The Key To Progress. Don't Give Up!
+        </h1>
+</div>
+</div>
+<div class="flex flex-col" style="flex-basis: 40%;">
+<div class="bg-primary px-6 py-8">
+<p class="text-white text-14pt text-center">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+</div>
+<div class="flex-grow bg-background-light dark:bg-background-dark px-6 py-10 flex items-center justify-center">
+<button class="w-full text-center py-4 px-8 rounded-30px border border-gray-300 dark:border-button-border-dark bg-gray-200 dark:bg-button-dark text-text-light dark:text-text-dark font-semibold text-16pt transition-colors duration-200 hover:bg-gray-300 dark:hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary focus:ring-offset-background-light dark:focus:ring-offset-background-dark">
+          Next
+        </button>
+</div>
+</div>
+</div>
+
+</body></html>

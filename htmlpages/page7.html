@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Account</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<style>.material-icons {
+      font-size: 24px;
+      line-height: 1;
+    }
+    .fingerprint-icon {
+      background: linear-gradient(135deg, #A445B2, #D41872, #FF0066);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      font-size: 28px;
+    }
+  </style>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "background-dark": "#212121",
+            "background-light": "#F5F5F5", 
+            "purple-accent": "#947BFF",
+            "yellow-accent": "#F9ED32",
+            "bright-text": "#FFFFFF",
+            "dim-text-dark": "#BDBDBD",
+            "dim-text-light": "#616161",
+            "form-field-bg": "#FFFFFF",
+            "form-field-text": "#212121",
+            "form-field-placeholder": "#616161",
+            "button-dark": "#333333",
+            "button-light": "#E0E0E0",
+            "button-border-dark": "#616161",
+            "button-border-light": "#BDBDBD",
+            "social-button-bg": "#FFFFFF",
+          },
+          fontFamily: {
+            display: ["Poppins", "sans-serif"],
+          },
+        },
+      },
+    };
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark">
+<div class="mx-auto flex h-full min-h-screen w-full max-w-[390px] flex-col overflow-y-auto bg-background-light dark:bg-background-dark">
+<div class="bg-background-light dark:bg-background-dark px-6 pt-4 pb-8">
+<div class="relative flex w-full items-center justify-center">
+<button class="absolute left-0">
+<i class="material-icons text-dim-text-light dark:text-bright-text">arrow_back</i>
+</button>
+<h1 class="text-xl font-bold text-yellow-accent">Create Account</h1>
+</div>
+<h2 class="mt-6 text-2xl font-bold text-dim-text-light dark:text-bright-text">Let's Start!</h2>
+</div>
+<div class="flex-grow bg-purple-accent px-6 py-8">
+<form action="#" method="POST">
+<div class="space-y-6">
+<div>
+<label class="block text-base font-medium text-bright-text" for="full-name">Full name</label>
+<div class="mt-2">
+<input class="block w-full rounded-xl border-0 p-4 text-form-field-text placeholder:text-form-field-placeholder focus:ring-2 focus:ring-inset focus:ring-blue-500" id="full-name" name="full-name" placeholder="John Doe" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-base font-medium text-bright-text" for="email">Email or Mobile Number</label>
+<div class="mt-2">
+<input class="block w-full rounded-xl border-0 p-4 text-form-field-text placeholder:text-form-field-placeholder focus:ring-2 focus:ring-inset focus:ring-blue-500" id="email" name="email" placeholder="example@example.com" type="text"/>
+</div>
+</div>
+<div>
+<label class="block text-base font-medium text-bright-text" for="password">Password</label>
+<div class="mt-2">
+<input class="block w-full rounded-xl border-0 p-4 text-form-field-text placeholder:text-form-field-placeholder focus:ring-2 focus:ring-inset focus:ring-blue-500" id="password" name="password" placeholder="**********" type="password"/>
+</div>
+</div>
+<div>
+<label class="block text-base font-medium text-bright-text" for="confirm-password">Confirm Password</label>
+<div class="mt-2">
+<input class="block w-full rounded-xl border-0 p-4 text-form-field-text placeholder:text-form-field-placeholder focus:ring-2 focus:ring-inset focus:ring-blue-500" id="confirm-password" name="confirm-password" placeholder="**********" type="password"/>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="bg-background-light dark:bg-background-dark px-6 py-8">
+<p class="text-center text-xs text-dim-text-light dark:text-dim-text-dark">
+        By continuing, you agree to 
+        <a class="font-medium text-yellow-accent" href="#">Terms of Use</a> and 
+        <a class="font-medium text-yellow-accent" href="#">Privacy Policy.</a>
+</p>
+<button class="mt-6 w-full rounded-full border border-button-border-light bg-button-light py-4 text-lg font-medium text-form-field-text dark:border-button-border-dark dark:bg-button-dark dark:text-bright-text" type="submit">
+        Sign Up
+      </button>
+<p class="mt-8 text-center text-sm text-dim-text-light dark:text-dim-text-dark">or sign up with</p>
+<div class="mt-4 flex justify-center space-x-6">
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-social-button-bg shadow">
+<img alt="Google icon" class="h-6 w-6" src="https://lh3.googleusercontent.com/COxitqgJr1sJnIDe8-jiKhxDx1FrYbtRHKJ9z_hELisAlapwE9LUPh6fcXIfb5vwpbMl4xl9H9TRFPc5NOO8Sb3VSgIBrfRYvW6cUA"/>
+</button>
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-social-button-bg shadow">
+<img alt="Facebook icon" class="h-7 w-7" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHeuWZ6dGhKGK2esIEAaUTWmxrOGFuKeJhwKNpjWX73sDxAO8T7WogDhwVJctT-xcEJCN20kB1Lo-c-7j6bycRI3d8y7N7k5nmsnFUXN-SDt7Qxsy-h3GC_K9Bq2Kxe1qokyWdmnisKB0jBk6FDMVY1gazycmLzFRt47_BQURPY7i6y5dqKFxGyBJsheeLYrIKVi7gNi3o9hBHDFL5Bs1GbO-9CZAQSmjmzOqtnYQs1PCEbhNRcMTU3CsFA2HFrRSDRzFiiCAY-eA"/>
+</button>
+<button class="flex h-12 w-12 items-center justify-center rounded-full bg-social-button-bg shadow">
+<i class="material-icons fingerprint-icon">fingerprint</i>
+</button>
+</div>
+<p class="mt-12 text-center text-sm text-dim-text-light dark:text-dim-text-dark">
+        Already have an account? 
+        <a class="font-medium text-yellow-accent" href="#">Log In</a>
+</p>
+</div>
+</div>
+
+</body></html>
